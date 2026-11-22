@@ -1,0 +1,30 @@
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+
+# Android Studio
+.idea/
+*.iml
+
+# Local SDK configuration
+local.properties
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.apk
+*.aab
+
+# Sensitive signing files
+*.jks
+*.keystore
+
+# OS generated files
+.DS_Store
+Thumbs.db
