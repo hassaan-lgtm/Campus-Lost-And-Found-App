@@ -45,4 +45,22 @@
     <string name="hub_subtitle">Campus Lost &amp; Found Hub</string>
     <string name="missing_item_sub">Missing an item?</string>
     <string name="recent_items_title">Recent Campus Items</string>
+
+    <!-- Dashboard Strings -->
+    <string name="dash_welcome">Welcome, Campus User!</string>
+    <string name="hint_search_items">🔍 Search lost or found items&#8230;</string>
+    <string name="title_report_lost">Report Lost Item</string>
+    <string name="sub_report_lost">File a lost report</string>
+    <string name="btn_post">＋ Post</string>
+    <string name="title_report_found">Found an Item?</string>
+    <string name="sub_report_found">Help return an item</string>
+    <string name="btn_submit_found">📍 Submit</string>
+    <string name="sample_item1_title">Car Key with Blue Lanyard</string>
+    <string name="sample_item1_sub">Found near Central Library • 2 hrs ago</string>
+    <string name="status_found">FOUND</string>
+    <string name="sample_item2_title">Black Wireless Headphones</string>
+    <string name="sample_item2_sub">Lost near Science Block B • Yesterday</string>
+    <string name="status_lost">LOST</string>
+    <string name="emoji_key">🔑</string>
+    <string name="emoji_headphones">🎧</string>
 </resources>

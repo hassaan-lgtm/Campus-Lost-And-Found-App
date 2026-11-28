@@ -1,7 +1,10 @@
 <resources>
-    <!-- Base application theme. -->
+    <!-- Base application theme for Night Mode. -->
     <style name="Base.Theme.CampusApp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/primary_theme</item>
+        <item name="android:windowBackground">@color/bg_app</item>
+        <item name="android:textColorPrimary">@color/text_primary_theme</item>
     </style>
+
+    <style name="Theme.CampusApp" parent="Base.Theme.CampusApp" />
 </resources>

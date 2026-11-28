@@ -6,9 +6,9 @@
     <color name="black">#000000</color>
     <color name="transparent">#00000000</color>
 
-    <!-- Primary Colors -->
-    <color name="primary">#1976D2</color>
-    <color name="primary_dark">#0D47A1</color>
+    <!-- Base Palette -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
     <color name="primary_light">#BBDEFB</color>
     <color name="accent">#03A9F4</color>
 
@@ -56,5 +56,27 @@
     <color name="warning">#F9A825</color>
     <color name="error">#D32F2F</color>
     <color name="info">#0288D1</color>
+
+    <!-- Semantic Adaptive Colors (Light Mode) -->
+    <color name="bg_app">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="input_bg">#F1F5F9</color>
+    <color name="header_bg">#1976D2</color>
+    <color name="border_color">#E2E8F0</color>
+    <color name="primary_theme">#1976D2</color>
+    <color name="primary_card_bg">#1976D2</color>
+    <color name="icon_bg">#DBEAFE</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary_theme">#0F172A</color>
+    <color name="text_secondary_theme">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_title_theme">#0D47A1</color>
+
+    <!-- Status Badges -->
+    <color name="status_found_bg">#DCFCE7</color>
+    <color name="status_found_text">#15803D</color>
+    <color name="status_lost_bg">#FFE4E6</color>
+    <color name="status_lost_text">#BE123C</color>
 
 </resources>
