@@ -1,18 +1,25 @@
 package com.example.campus_app;
 
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.util.Patterns;
+import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.ProgressBar;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class ForgotPassword extends AppCompatActivity {
+
+    private boolean isSending = false;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -29,15 +36,51 @@ public class ForgotPassword extends AppCompatActivity {
         EditText etForgotEmail = findViewById(R.id.etForgotEmail);
         Button btnResetPassword = findViewById(R.id.btnResetPassword);
         TextView tvBackToLogin = findViewById(R.id.tvBackToLogin);
+        ProgressBar progressBar = findViewById(R.id.progressBar);
 
         btnResetPassword.setOnClickListener(v -> {
+            if (isSending) return;
+
             String email = etForgotEmail.getText().toString().trim();
+
             if (email.isEmpty()) {
-                etForgotEmail.setError("Email is required");
+                etForgotEmail.setError("Email address is required");
                 etForgotEmail.requestFocus();
                 return;
             }
-            Toast.makeText(this, "Password reset link sent to your email!", Toast.LENGTH_SHORT).show();
+
+            if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
+                etForgotEmail.setError("Please enter a valid email address");
+                etForgotEmail.requestFocus();
+                return;
+            }
+
+            // Initiate simulated password recovery
+            isSending = true;
+            btnResetPassword.setEnabled(false);
+            btnResetPassword.setText(R.string.msg_sending_link);
+            if (progressBar != null) {
+                progressBar.setVisibility(View.VISIBLE);
+            }
+
+            // Simulate network request delay (1.5 seconds)
+            new Handler(Looper.getMainLooper()).postDelayed(() -> {
+                isSending = false;
+                btnResetPassword.setEnabled(true);
+                btnResetPassword.setText(R.string.send_reset);
+                if (progressBar != null) {
+                    progressBar.setVisibility(View.GONE);
+                }
+
+                // Show recovery confirmation dialog
+                new AlertDialog.Builder(ForgotPassword.this)
+                        .setTitle("Recovery Link Sent")
+                        .setMessage("A password reset link has been sent to:\n\n" + email + "\n\nPlease check your inbox to reset your password.")
+                        .setPositiveButton("Back to Login", (dialog, which) -> finish())
+                        .setCancelable(false)
+                        .show();
+
+            }, 1500);
         });
 
         if (tvBackToLogin != null) {

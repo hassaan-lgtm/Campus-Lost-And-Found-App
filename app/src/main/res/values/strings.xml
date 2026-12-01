@@ -24,6 +24,7 @@
     <string name="msg_forgot_password_dialog">Enter your campus email to receive a password reset link:</string>
     <string name="msg_reset_link_sent">Password reset link has been sent.</string>
     <string name="send_reset">Send Link</string>
+    <string name="msg_sending_link">Sending Link&#8230;</string>
     <string name="cancel">Cancel</string>
     <string name="welcome_guest">Welcome, Guest!</string>
     <string name="welcome_user">Welcome, %1$s!</string>
