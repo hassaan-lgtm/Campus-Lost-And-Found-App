@@ -1,5 +1,5 @@
 
-package models;
+package com.example.campus_app.models;
 
 public class Item {
 
