@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/dashboard_secondary_card"
+    android:elevation="2dp"
+    android:padding="16dp">
+
+    <!-- Item Emoji Background -->
+    <View
+        android:id="@+id/iconBg"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:background="@drawable/dashboard_icon_bg"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Item Emoji -->
+    <TextView
+        android:id="@+id/tvItemEmoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔑"
+        android:textSize="20sp"
+        app:layout_constraintTop_toTopOf="@id/iconBg"
+        app:layout_constraintBottom_toBottomOf="@id/iconBg"
+        app:layout_constraintStart_toStartOf="@id/iconBg"
+        app:layout_constraintEnd_toEndOf="@id/iconBg" />
+
+    <!-- Item Name -->
+    <TextView
+        android:id="@+id/tvItemName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Black Wallet"
+        android:textColor="@color/text_primary_theme"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/iconBg"
+        app:layout_constraintEnd_toStartOf="@id/tvItemStatus"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Item Status -->
+    <TextView
+        android:id="@+id/tvItemStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/status_found_bg"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:text="Found"
+        android:textColor="@color/status_found_text"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Item Description -->
+    <TextView
+        android:id="@+id/tvItemDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:text="Found near University Library"
+        android:textColor="@color/text_secondary_theme"
+        android:textSize="12sp"
+        app:layout_constraintStart_toEndOf="@id/iconBg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvItemName" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
