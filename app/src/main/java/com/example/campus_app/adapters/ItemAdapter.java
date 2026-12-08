@@ -3,7 +3,9 @@ package com.example.campus_app.adapters;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.PopupMenu;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
@@ -102,6 +104,37 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.ItemViewHolder
                     )
             );
         }
+
+        // Floating Popup Menu on individual item click or long click
+        View.OnClickListener showMenuListener = v -> {
+            PopupMenu popup = new PopupMenu(v.getContext(), v);
+            popup.getMenu().add(0, 1, 0, "Edit Item");
+            popup.getMenu().add(0, 2, 0, "Delete Item");
+            popup.getMenu().add(0, 3, 0, "View Details");
+
+            popup.setOnMenuItemClickListener(item -> {
+                int id = item.getItemId();
+                if (id == 1) {
+                    Toast.makeText(v.getContext(), "Edit: " + currentItem.getItemName(), Toast.LENGTH_SHORT).show();
+                    return true;
+                } else if (id == 2) {
+                    Toast.makeText(v.getContext(), "Delete: " + currentItem.getItemName(), Toast.LENGTH_SHORT).show();
+                    return true;
+                } else if (id == 3) {
+                    Toast.makeText(v.getContext(), "View Details: " + currentItem.getItemName(), Toast.LENGTH_SHORT).show();
+                    return true;
+                }
+                return false;
+            });
+
+            popup.show();
+        };
+
+        holder.itemView.setOnClickListener(showMenuListener);
+        holder.itemView.setOnLongClickListener(v -> {
+            showMenuListener.onClick(v);
+            return true;
+        });
     }
 
     // Returns total number of items
