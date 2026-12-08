@@ -20,15 +20,12 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.ItemViewHolder
 
     // Data source
     private ArrayList<Item> itemList;
-
-    // Constructor
     public ItemAdapter(ArrayList<Item> itemList) {
         this.itemList = itemList;
     }
 
     // ViewHolder: Holds references to item views
     public static class ItemViewHolder extends RecyclerView.ViewHolder {
-
         TextView tvItemEmoji, tvItemName;
         TextView tvItemDescription, tvItemStatus;
 
@@ -41,7 +38,6 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.ItemViewHolder
             tvItemStatus = itemView.findViewById(R.id.tvItemStatus);
         }
     }
-
     // Creates the item layout
     @NonNull
     @Override
