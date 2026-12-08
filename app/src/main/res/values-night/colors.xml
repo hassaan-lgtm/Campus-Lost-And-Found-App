@@ -10,13 +10,11 @@
     <color name="primary_card_bg">#0284C7</color>
     <color name="icon_bg">#334155</color>
 
-    <!-- Text Colors -->
     <color name="text_primary_theme">#F8FAFC</color>
     <color name="text_secondary_theme">#94A3B8</color>
     <color name="text_on_primary">#F8FAFC</color>
     <color name="text_title_theme">#38BDF8</color>
 
-    <!-- Status Badges -->
     <color name="status_found_bg">#064E3B</color>
     <color name="status_found_text">#34D399</color>
     <color name="status_lost_bg">#4C0519</color>
